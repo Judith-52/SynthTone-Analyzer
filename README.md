@@ -141,11 +141,11 @@ Random Forest 알고리즘을 활용하여 두 종류의 분류 모델을 구성
 
 ### 초기 실행 화면
 
-![Main Screen](screenshots/main.webp)
+![Main Screen](screenshots/main.png)
 
 ### 음색 분석 및 제작 가이드
 
-![Analysis Result](screenshots/analysis_result.webp)
+![Analysis Result](screenshots/analysis_result.png)
 
 기존 실행 화면에서는 SynthTone Profiler라는 프로그램 명칭을 사용하였습니다.
 
